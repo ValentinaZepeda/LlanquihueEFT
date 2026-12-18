@@ -30,4 +30,4 @@ El proyecto está organizado de forma modular dentro del directorio src/
 
 ### Clonar el repositorio
 Abrir una terminal o consola de comandos y ejecute las siguientes instrucciones para descargar el proyecto y acceder a su carpeta raiz:
-
+https://github.com/ValentinaZepeda/LlanquihueTourEFT.git](https://github.com/ValentinaZepeda/LlanquihueTourEFT.git
