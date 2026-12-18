@@ -1,0 +1,7 @@
+CLIENTE;18456789-2;Camila Rojas;camila.rojas@gmail.cl;Santiago
+CLIENTE;19234567-K;Diego Morales;diego.morales@gmail.cl;Valparaiso
+GUIA;15678901-3;Pedro Parra;pedro.parra@llanquihuetour.cl;Ingles y Espanol
+GUIA;16789012-4;Ana Torres;ana.torres@llanquihuetour.cl;Aleman y Espanol
+PROVEEDOR;76123456-7;Sabores del Lago;contacto@saboresdellago.cl;Gastronomia
+PROVEEDOR;77987654-1;Transportes Osorno;reservas@transosorno.cl;Transporte
+CLIENTE;123-X;Registro Invalido;invalido@gmail.cl;Concepcion
